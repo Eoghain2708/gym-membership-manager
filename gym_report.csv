@@ -1,0 +1,26 @@
+visitId,memberEmail,memberName,membershipType,checkInTime,sessionType,durationMinutes,caloriesBurned,rewardPoints
+V001,user1@email.com,Alice Smith,STANDARD,2025-04-01T08:00,CARDIO,45,320,4.00
+V002,user2@email.com,Bob Jones,PREMIUM,2025-04-01T09:30,WEIGHTS,60,450,9.00
+V003,user3@email.com,Charlie Green,VIP,2025-04-01T10:15,YOGA,50,200,10.00
+V004,user1@email.com,Alice Smith,STANDARD,2025-04-01T12:00,HIIT,40,380,4.00
+V005,user4@email.com,Dana White,PREMIUM,2025-04-01T18:10,CARDIO,70,520,15.50
+V006,user5@email.com,Evan Black,VIP,2025-04-01T18:20,WEIGHTS,65,480,22.00
+V007,user6@email.com,Fiona Blue,STANDARD,2025-04-01T18:35,YOGA,55,210,5.00
+V008,user2@email.com,Bob Jones,PREMIUM,2025-04-01T19:00,HIIT,50,430,7.50
+V009,user7@email.com,George King,STANDARD,2025-04-01T19:10,CARDIO,30,250,3.00
+V010,user8@email.com,Hannah Scott,VIP,2025-04-01T19:20,SWIMMING,80,600,26.00
+V011,user3@email.com,Charlie Green,VIP,2025-04-01T20:00,WEIGHTS,75,520,24.00
+V012,user9@email.com,Ian Wright,STANDARD,2025-04-01T20:15,HIIT,45,390,4.00
+V013,user1@email.com,Alice Smith,STANDARD,2025-04-01T20:30,CARDIO,35,260,3.00
+V014,user10@email.com,Julia Hart,PREMIUM,2025-04-02T07:45,YOGA,60,220,9.00
+V015,user11@email.com,Kevin Lee,VIP,2025-04-02T08:15,WEIGHTS,90,650,28.00
+V016,user4@email.com,Dana White,PREMIUM,2025-04-02T08:30,HIIT,45,400,6.00
+V017,user12@email.com,Lisa Ray,STANDARD,2025-04-02T09:00,CARDIO,50,310,5.00
+V018,user2@email.com,Bob Jones,PREMIUM,2025-04-02T09:30,SWIMMING,70,500,15.50
+V019,user13@email.com,Mark Hill,STANDARD,2025-04-02T18:05,WEIGHTS,60,420,6.00
+V020,user5@email.com,Evan Black,VIP,2025-04-02T18:10,CARDIO,55,450,20.00
+V021,user5@email.com,Evan Black,VIP,2025-04-02T18:45,HIIT,50,470,20.00
+V022,user5@email.com,Evan Black,VIP,2025-04-02T19:10,YOGA,40,210,8.00
+V023,user14@email.com,Nina Ford,STANDARD,2025-04-02T19:20,CARDIO,30,240,3.00
+V024,user15@email.com,Owen Price,PREMIUM,2025-04-02T19:35,SWIMMING,85,620,17.00
+V025,user3@email.com,Charlie Green,VIP,2025-04-02T20:00,HIIT,65,500,22.00
