@@ -1,0 +1,11 @@
+# Build folders
+bin/
+target/
+out/
+build/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
